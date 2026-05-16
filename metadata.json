@@ -1,0 +1,6 @@
+{
+  "name": "NeonCode IDE - Multi-Language Compiler",
+  "description": "A powerful, browser-based online IDE and compiler supporting 10+ languages with WebAssembly execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
